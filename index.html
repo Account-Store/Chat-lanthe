@@ -13,19 +13,8 @@
   .top{display:flex;justify-content:space-between;align-items:center;background:#ffffff14;border:1px solid #ffffff22;padding:10px 14px;border-radius:100px;backdrop-filter:blur(10px);font-size:13px}
   .live{color:#25D366;font-weight:700}
   .hero{text-align:center;margin-top:18px}
-  /* PHOTO EKA MEKE - LOKU SIZE */
-  .profile-photo{
-    width:220px;
-    height:220px;
-    object-fit:cover;
-    border-radius:40px;
-    border:5px solid #25D366;
-    box-shadow:0 20px 50px #25d36666, 0 0 0 6px #ffffff15;
-    margin:0 auto;
-    display:block;
-    transform:rotate(-2deg);
-  }
-  h1{font-size:48px;font-weight:900;letter-spacing:-1px;margin-top:18px;line-height:1}
+  .profile-photo{width:220px;height:220px;object-fit:cover;border-radius:40px;border:5px solid #25D366;box-shadow:0 20px 50px #25d36666,0 0 0 6px #ffffff15;margin:0 auto;display:block;transform:rotate(-2deg)}
+  h1{font-size:50px;font-weight:900;letter-spacing:-1px;margin-top:18px;line-height:1}
   h1 span{color:#25D366}
   .tag{background:#25D366;color:black;font-weight:800;font-size:12px;padding:6px 12px;border-radius:100px;display:inline-block;margin-top:12px}
   .desc{color:#aeb8c2;margin-top:14px;line-height:1.6;font-size:15px}
@@ -33,12 +22,16 @@
   .join small{display:block;font-weight:400;font-size:12px;opacity:.7}
   .card{background:#141a22;border:1px solid #ffffff14;border-radius:22px;padding:18px;margin-top:18px}
   .card h2{font-size:18px;margin-bottom:12px}
+  .stats{display:flex;gap:10px;margin-top:18px}
+  .stat{flex:1;background:#141a22;border:1px solid #ffffff14;border-radius:18px;padding:14px;text-align:center}
+  .stat b{font-size:22px;display:block;color:#25D366}
+  .stat span{font-size:12px;color:#9aa7b3}
   .admin{display:flex;align-items:center;gap:12px;background:#ffffff0d;padding:12px;border-radius:16px;margin-bottom:10px}
   .av{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#ff5e8a,#ff9a3d);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900}
   .av2{background:linear-gradient(135deg,#7c5cff,#00c6ff)}
   .admin b{display:block}
   .admin span{color:#9aa7b3;font-size:13px}
-  .admin a{margin-left:auto;background:#25D366;color:black;padding:8px 12px;border-radius:100px;text-decoration:none;font-weight:800;font-size:12px}
+  .admin a{margin-left:auto;background:#25D366;color:black;padding:9px 12px;border-radius:100px;text-decoration:none;font-weight:800;font-size:12px;white-space:nowrap}
   .rule{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid #ffffff10}
   .rule:last-child{border:0}
   .rule .ico{width:42px;height:42px;flex-shrink:0;background:#1e2a36;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:20px}
@@ -48,6 +41,20 @@
   .marquee{overflow:hidden;white-space:nowrap;margin-top:20px;opacity:.8}
   .marquee span{display:inline-block;animation:scroll 12s linear infinite;font-weight:700}
   @keyframes scroll{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+  /* QR */
+  .qr-box{text-align:center}
+  .qr-box img{width:210px;height:210px;object-fit:contain;background:white;padding:10px;border-radius:20px;margin:10px auto;display:block}
+  .qr-box small{color:#9aa7b3;font-size:12px}
+  /* WHY JOIN */
+  .why{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .why div{background:#ffffff0d;padding:14px;border-radius:16px;text-align:center}
+  .why span{font-size:26px;display:block}
+  .why b{font-size:13px}
+  .why p{font-size:11px;color:#9aa7b3;margin-top:4px}
+  .chat-preview{background:#0e151d;border-radius:18px;padding:12px;margin-top:12px}
+  .msg{background:#1f2a37;padding:10px 12px;border-radius:14px;border-bottom-left-radius:4px;margin-bottom:8px;font-size:13px;max-width:85%}
+  .msg.me{background:#005c4b;margin-left:auto;border-bottom-left-radius:14px;border-bottom-right-radius:4px}
+  .msg small{display:block;font-size:10px;color:#8a97a5;margin-top:4px}
 </style>
 </head>
 <body>
@@ -56,22 +63,59 @@
   <div class="top"><span>💬 CHAT LANTHE</span><span class="live">● LIVE NOW</span></div>
 
   <div class="hero">
-    <!-- ME THANATA UBE PHOTO EKA ENNE -->
     <img src="69351934-B2DA-4475-ABF9-157949E04D37.png" alt="CHAT LANTHE" class="profile-photo">
     <h1>CHAT<br><span>LANTHE</span></h1>
     <div class="tag">✨ FUN • FRIENDS • VIBES ✨</div>
     <p class="desc">Gossip walin patan aran, hasa walin iwarawena<br>ape thana! Yaluwo set eka hamadama active. 🫠💕</p>
   </div>
 
+  <div class="stats">
+    <div class="stat"><b>100+</b><span>🔥 Active Members</span></div>
+    <div class="stat"><b>24/7</b><span>💬 Always Online</span></div>
+    <div class="stat"><b>100%</b><span>❤️ Fun Guarantee</span></div>
+  </div>
+
   <a class="join" href="https://chat.whatsapp.com/L0FAhBb7GE9IvI8izXNlSb?s=cl&p=i&iam=2" target="_blank">JOIN GROUP NOW 🚀<small>WhatsApp eken directly join wenna</small></a>
 
   <div class="marquee"><span>🔥 JOIN NOW • FUN EKE INNA • ACTIVE INNA • CHAT LANTHE • 🔥</span></div>
 
+  <!-- WHY JOIN -->
+  <div class="card">
+    <h2>😍 Ai Join Wenne?</h2>
+    <div class="why">
+      <div><span>😂</span><b>Daily Fun</b><p>Meme, joke, gossip hamadama!</p></div>
+      <div><span>👯</span><b>New Friends</b><p>Aluth yaluwo set ekak!</p></div>
+      <div><span>🎮</span><b>Games & Chat</b><p>Night chat, games, vibes!</p></div>
+      <div><span>🛡️</span><b>Safe Place</b><p>Adminla balan inne!</p></div>
+    </div>
+  </div>
+
+  <!-- LIVE CHAT PREVIEW -->
+  <div class="card">
+    <h2>💬 Group Eke Vibe Eka</h2>
+    <div class="chat-preview">
+      <div class="msg">Yako ada class eke una de ahuwada? 😂<small>Lehan • 8:12 PM</small></div>
+      <div class="msg me">Kiyapan bn, matath ahanna onee 😭🔥<small>Senuda • 8:13 PM</small></div>
+      <div class="msg">Chat Lanthe thamai best group eka 🫠💕<small>Member • 8:14 PM</small></div>
+    </div>
+    <p style="font-size:12px;color:#8a97a5">Me wage fun eka ubata miss wenna epa!</p>
+  </div>
+
+  <!-- ADMINS - AUTO MSG -->
   <div class="card">
     <h2>👑 Admins La</h2>
-    <div class="admin"><div class="av">L</div><div><b>Admin Lehan 👑</b><span>0764290237</span></div><a href="https://wa.me/94764290237">CHAT</a></div>
-    <div class="admin"><div class="av av2">S</div><div><b>Admin Senuda 👑</b><span>0769419136</span></div><a href="https://wa.me/94769419136">CHAT</a></div>
-    <p style="font-size:12px;color:#8a97a5;margin-top:6px">Prashnayak thiyenawanam admin kenekta kiyanna, group eke randu wenna epa! ❤️</p>
+    <div class="admin"><div class="av">L</div><div><b>Admin Lehan 👑</b><span>0764290237 • Online</span></div><a href="https://wa.me/94764290237?text=HI%20Admin%20lehan%20%E2%9C%8C%EF%B8%8F%20Mama%20CHAT%20LANTHE%20group%20ekata%20join%20wenna%20kamatheee%20%F0%9F%94%A5" target="_blank">CHAT 💬</a></div>
+    <div class="admin"><div class="av av2">S</div><div><b>Admin Senuda 👑</b><span>0769419136 • Online</span></div><a href="https://wa.me/94769419136?text=HI%20Admin%20senuda%20%E2%9C%8C%EF%B8%8F%20Mama%20CHAT%20LANTHE%20group%20ekata%20join%20wenna%20kamatheee%20%F0%9F%94%A5" target="_blank">CHAT 💬</a></div>
+    <p style="font-size:12px;color:#8a97a5;margin-top:6px">CHAT button eka ebuvama "HI Admin lehan / senuda" kiyala auto type wela yanawa! Prashnayak thiyenawanam admin kenekta kiyanna ❤️</p>
+  </div>
+
+  <!-- QR CODE -->
+  <div class="card qr-box">
+    <h2>📷 QR Eken Join Wenna</h2>
+    <p style="font-size:13px;color:#aeb8c2">WhatsApp camera eken scan karapan!</p>
+    <img src="qr.jpg" alt="CHAT LANTHE QR Code">
+    <small>Scan this QR code using WhatsApp camera to join</small>
+    <a class="join" href="https://chat.whatsapp.com/L0FAhBb7GE9IvI8izXNlSb?s=cl&p=i&iam=2" target="_blank" style="margin-top:14px;padding:13px;font-size:15px">OR LINK EKEN JOIN WENNA 👆</a>
   </div>
 
   <div class="card">
@@ -90,7 +134,7 @@
   </div>
 
   <a class="join" href="https://chat.whatsapp.com/L0FAhBb7GE9IvI8izXNlSb?s=cl&p=i&iam=2" target="_blank">JOIN CHAT LANTHE 💬</a>
-  <p class="footer">Made with ❤️ for CHAT LANTHE<br>© 2026 - All Rights Reserved</p>
+  <p class="footer">Made with ❤️ for ADMIN LEHAN<br>© 2026 - All Rights Reserved</p>
 </div>
 </body>
 </html>
